@@ -1,0 +1,148 @@
+.root {
+    -fx-background-image: url("../Asset/menu-background.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+/* Scoreboard at the top */
+.scoreboard {
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+    -fx-padding: 10px 20px;
+    -fx-alignment: center;
+}
+
+/* Scoreboard text */
+.score-label {
+    -fx-font-size: 18px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.bottom-section{
+	-fx-max-height: 160px;
+}
+
+.status-title {
+	-fx-font-size: 20px;
+	-fx-font-weight: bold;
+    -fx-text-fill: white;
+	-fx-background-color: #5c4731;
+	-fx-padding: 5px 10px;
+	-fx-alignment: center;
+	-fx-min-width: 200px;
+}
+
+.action-title {
+	-fx-font-size: 20px;
+	-fx-font-weight: bold;
+    -fx-text-fill: white;
+	-fx-background-color: #5c4731;
+	-fx-padding: 5px 10px;
+	-fx-alignment: center;
+}
+
+.stats-title {
+	-fx-font-size: 20px;
+	-fx-font-weight: bold;
+    -fx-text-fill: white;
+	-fx-background-color: #5c4731;
+	-fx-padding: 5px 10px;
+	-fx-alignment: center;
+}
+
+/* Status Box (Health, Energy, XP) */
+.status-container {
+	-fx-background-color: #c69d72;
+    -fx-spacing: 15px;
+    -fx-padding: 0 10px;
+    -fx-alignment: center;
+	-fx-min-width: 200px;
+	-fx-border-color: black;
+	-fx-border-width: 2px;
+	-fx-border-style: solid;
+}
+
+/* Status Labels */
+.status-label {
+    -fx-font-size: 18px;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+}
+
+/* Progress bar styling */
+.health-bar, .energy-bar, .xp-bar {
+    -fx-pref-width: 180px;
+    -fx-pref-height: 15px;
+	
+}
+
+.health-bar .track, .energy-bar .track, .xp-bar .track{
+    -fx-background-color: grey;
+	-fx-border-color: black;
+	-fx-border-width: 1px;
+}
+
+.health-bar .bar {
+    -fx-background-color: #00ff00; /* Green for health */
+}
+
+.energy-bar .bar {
+    -fx-background-color: #0000ff; /* Blue for energy */
+}
+
+.xp-bar .bar {
+    -fx-background-color: #ffcc00; /* Yellow for XP */
+}
+
+.action-container{
+	-fx-background-color: #c69d72;
+	-fx-spacing: 15px;
+    -fx-padding: 10px 0 ;
+	-fx-alignment: center;
+	-fx-border-color: black;
+	-fx-border-width: 2px;
+	-fx-border-style: solid;
+}
+
+.stats-container{
+	-fx-background-color: #c69d72;
+	-fx-background-repeat: no-repeat;
+	-fx-spacing: 15px;
+	-fx-padding: 10px 0 ;
+	-fx-alignment: center;
+	-fx-border-color: black;
+	-fx-border-width: 2px;
+	-fx-border-style: solid;
+}
+
+/* Buttons for Fight, Shop, and Items */
+.action-button {
+    -fx-min-width: 80px;
+    -fx-min-height: 30px;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: #0077cc;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}
+
+.action-button:hover {
+    -fx-background-color: #0055aa;
+}
+
+/* Action Box (bottom buttons) */
+.action-buttons {
+    -fx-spacing: 10px;
+	-fx-padding: 10px;
+    -fx-alignment: center;
+}
+
+/* Character Box */
+.character-container {
+    -fx-background-image: url("../Asset/GameScene_Background.jpg");
+	-fx-background-size: stretch; /* Stretches the image */
+	-fx-background-repeat: no-repeat;
+    -fx-padding: 20px;
+    -fx-alignment: center;
+}

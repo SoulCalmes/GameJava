@@ -1,0 +1,21 @@
+.root{
+	-fx-background-image: url("../Asset/menu-background.jpg");
+	-fx-background-size: cover;
+}
+
+.menubox{
+	-fx-padding: 75px 75px 75px 75px;
+}
+
+.button{
+	-fx-min-width: 300px;
+	-fx-min-height: 50px;
+	-fx-font-size: 24px;
+	-fx-font-family: "Impact";
+}
+
+.title {
+    -fx-font-family: "Impact";
+    -fx-font-size: 100px;
+    -fx-text-fill: white;
+}
